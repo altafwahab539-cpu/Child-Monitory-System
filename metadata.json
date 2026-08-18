@@ -1,0 +1,6 @@
+{
+  "name": "Child Monitoring System",
+  "description": "An enterprise-grade, comprehensive parental control and child safety simulation platform featuring Parent, Child, and Admin Dashboards with location tracking, safety zones, battery monitoring, and analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

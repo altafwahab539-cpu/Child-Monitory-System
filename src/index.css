@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Syne", "Inter", sans-serif;
+  
+  --color-custom-bg: #F8F7F4;
+  --color-custom-ink: #1A1A1E;
+  --color-custom-accent: #4F46E5;
+  --color-custom-faint: rgba(26, 26, 30, 0.08);
+  --color-custom-muted: rgba(26, 26, 30, 0.6);
+}
+
+/* Custom scrollbars and styling rules to match mock */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #1A1A1E;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #F8F7F4;
+}
+
+/* Hard outlines and high-contrast styling */
+.swiss-card {
+  border: 1.5px solid #1A1A1E;
+  border-radius: 4px;
+  background-color: #F8F7F4;
+  color: #1A1A1E;
+}
+
+.dark .swiss-card {
+  border: 1.5px solid #F8F7F4;
+  background-color: #1A1A1E;
+  color: #F8F7F4;
+}
